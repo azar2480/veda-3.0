@@ -1,0 +1,149 @@
+2025-10-07 23:06:58 - Found collections: ['antra_documents_001_project_41', 'antra_documents_001_project_36', 'antra_documents_001_project_57', 'antra_documents_001_project_34', 'antra_document_chunks_dense_001', 'proj_1__oai1536_hybrid', 'antra_document_chunks_dense_003', 'antra_documents_001_project_42', 'antra_documents_001_project_28', 'proj_2__minilm384_hybrid', 'antra_documents_001_project_31', 'proj_7__minilm384_hybrid', 'antra_document_chunks_dense_004', 'test_proj_123__minilm384_hybrid', 'proj_1__unknown384_hybrid', 'antra_documents_001_project_54', 'antra_documents_001_project_62', 'antraweb_vectors', 'antra_documents_001_project_58', 'antra_documents_001_project_53', 'documents', 'antra_document_chunks_new', 'project_6', 'antra_document_chunks_dense_005', 'antra_documents_001_project_25', 'antra_documents_001_project_32', 'antra_documents_001_project_37', 'antra_documents_1759562889_project_34', 'antra_documents_001_project_63', 'project_8', 'antra_documents_001', 'proj_5__minilm384_hybrid', 'proj_999__unknown384_hybrid', 'antra_documents_001_project_55', 'hr_policy_semantic', 'antra_documents_001_project_29', 'antra_document_chunks_dense_002', 'antra_documents_001_project_64', 'antra_documents_001_project_49', 'antra_documents_001_project_38', 'antra_document_chunks', 'antra_documents_001_project_48', 'antra_documents', 'quiz_chunks', 'antra_documents_001_project_30', 'antra_documents_001_project_3']
+2025-10-07 23:06:58 - 
+Optimizing collection: antra_documents_001_project_41
+2025-10-07 23:07:04 - Starting optimization for antra_documents_001_project_41 (Segments: 2, Max Size: 5000000)...
+2025-10-07 23:07:55 - Found collections: ['antra_documents_001_project_41', 'antra_documents_001_project_36', 'antra_documents_001_project_57', 'antra_documents_001_project_34', 'antra_document_chunks_dense_001', 'proj_1__oai1536_hybrid', 'antra_document_chunks_dense_003', 'antra_documents_001_project_42', 'antra_documents_001_project_28', 'proj_2__minilm384_hybrid', 'antra_documents_001_project_31', 'proj_7__minilm384_hybrid', 'antra_document_chunks_dense_004', 'test_proj_123__minilm384_hybrid', 'proj_1__unknown384_hybrid', 'antra_documents_001_project_54', 'antra_documents_001_project_62', 'antraweb_vectors', 'antra_documents_001_project_58', 'antra_documents_001_project_53', 'documents', 'antra_document_chunks_new', 'project_6', 'antra_document_chunks_dense_005', 'antra_documents_001_project_25', 'antra_documents_001_project_32', 'antra_documents_001_project_37', 'antra_documents_1759562889_project_34', 'antra_documents_001_project_63', 'project_8', 'antra_documents_001', 'proj_5__minilm384_hybrid', 'proj_999__unknown384_hybrid', 'antra_documents_001_project_55', 'hr_policy_semantic', 'antra_documents_001_project_29', 'antra_document_chunks_dense_002', 'antra_documents_001_project_64', 'antra_documents_001_project_49', 'antra_documents_001_project_38', 'antra_document_chunks', 'antra_documents_001_project_48', 'antra_documents', 'quiz_chunks', 'antra_documents_001_project_30', 'antra_documents_001_project_3']
+2025-10-07 23:07:55 - 
+Optimizing collection: antra_documents_001_project_41
+2025-10-07 23:08:01 - Starting optimization for antra_documents_001_project_41 (Segments: 2, Max Size: 5000000)...
+2025-10-07 23:08:56 - Found collections: ['antra_documents_001_project_41', 'antra_documents_001_project_36', 'antra_documents_001_project_57', 'antra_documents_001_project_34', 'antra_document_chunks_dense_001', 'proj_1__oai1536_hybrid', 'antra_document_chunks_dense_003', 'antra_documents_001_project_42', 'antra_documents_001_project_28', 'proj_2__minilm384_hybrid', 'antra_documents_001_project_31', 'proj_7__minilm384_hybrid', 'antra_document_chunks_dense_004', 'test_proj_123__minilm384_hybrid', 'proj_1__unknown384_hybrid', 'antra_documents_001_project_54', 'antra_documents_001_project_62', 'antraweb_vectors', 'antra_documents_001_project_58', 'antra_documents_001_project_53', 'documents', 'antra_document_chunks_new', 'project_6', 'antra_document_chunks_dense_005', 'antra_documents_001_project_25', 'antra_documents_001_project_32', 'antra_documents_001_project_37', 'antra_documents_1759562889_project_34', 'antra_documents_001_project_63', 'project_8', 'antra_documents_001', 'proj_5__minilm384_hybrid', 'proj_999__unknown384_hybrid', 'antra_documents_001_project_55', 'hr_policy_semantic', 'antra_documents_001_project_29', 'antra_document_chunks_dense_002', 'antra_documents_001_project_64', 'antra_documents_001_project_49', 'antra_documents_001_project_38', 'antra_document_chunks', 'antra_documents_001_project_48', 'antra_documents', 'quiz_chunks', 'antra_documents_001_project_30', 'antra_documents_001_project_3']
+2025-10-07 23:08:56 - 
+Optimizing collection: antra_documents_001_project_41
+2025-10-07 23:09:03 - [INFO] Optimization parameters applied for antra_documents_001_project_41 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:03 - 
+Optimizing collection: antra_documents_001_project_36
+2025-10-07 23:09:09 - [INFO] Optimization parameters applied for antra_documents_001_project_36 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:09 - 
+Optimizing collection: antra_documents_001_project_57
+2025-10-07 23:09:15 - [INFO] Optimization parameters applied for antra_documents_001_project_57 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:15 - 
+Optimizing collection: antra_documents_001_project_34
+2025-10-07 23:09:21 - [INFO] Optimization parameters applied for antra_documents_001_project_34 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:21 - 
+Optimizing collection: antra_document_chunks_dense_001
+2025-10-07 23:09:27 - [INFO] Optimization parameters applied for antra_document_chunks_dense_001 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:27 - 
+Optimizing collection: proj_1__oai1536_hybrid
+2025-10-07 23:09:33 - [INFO] Optimization parameters applied for proj_1__oai1536_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:33 - 
+Optimizing collection: antra_document_chunks_dense_003
+2025-10-07 23:09:39 - [INFO] Optimization parameters applied for antra_document_chunks_dense_003 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:39 - 
+Optimizing collection: antra_documents_001_project_42
+2025-10-07 23:09:45 - [INFO] Optimization parameters applied for antra_documents_001_project_42 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:45 - 
+Optimizing collection: antra_documents_001_project_28
+2025-10-07 23:09:51 - [INFO] Optimization parameters applied for antra_documents_001_project_28 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:51 - 
+Optimizing collection: proj_2__minilm384_hybrid
+2025-10-07 23:09:57 - [INFO] Optimization parameters applied for proj_2__minilm384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:09:57 - 
+Optimizing collection: antra_documents_001_project_31
+2025-10-07 23:10:03 - [INFO] Optimization parameters applied for antra_documents_001_project_31 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:03 - 
+Optimizing collection: proj_7__minilm384_hybrid
+2025-10-07 23:10:09 - [INFO] Optimization parameters applied for proj_7__minilm384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:09 - 
+Optimizing collection: antra_document_chunks_dense_004
+2025-10-07 23:10:15 - [INFO] Optimization parameters applied for antra_document_chunks_dense_004 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:15 - 
+Optimizing collection: test_proj_123__minilm384_hybrid
+2025-10-07 23:10:22 - [INFO] Optimization parameters applied for test_proj_123__minilm384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:22 - 
+Optimizing collection: proj_1__unknown384_hybrid
+2025-10-07 23:10:28 - [INFO] Optimization parameters applied for proj_1__unknown384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:28 - 
+Optimizing collection: antra_documents_001_project_54
+2025-10-07 23:10:34 - [INFO] Optimization parameters applied for antra_documents_001_project_54 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:34 - 
+Optimizing collection: antra_documents_001_project_62
+2025-10-07 23:10:40 - [INFO] Optimization parameters applied for antra_documents_001_project_62 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:40 - 
+Optimizing collection: antraweb_vectors
+2025-10-07 23:10:46 - [INFO] Optimization parameters applied for antraweb_vectors (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:46 - 
+Optimizing collection: antra_documents_001_project_58
+2025-10-07 23:10:52 - [INFO] Optimization parameters applied for antra_documents_001_project_58 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:52 - 
+Optimizing collection: antra_documents_001_project_53
+2025-10-07 23:10:58 - [INFO] Optimization parameters applied for antra_documents_001_project_53 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:10:58 - 
+Optimizing collection: documents
+2025-10-07 23:11:04 - [INFO] Optimization parameters applied for documents (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:04 - 
+Optimizing collection: antra_document_chunks_new
+2025-10-07 23:11:10 - [INFO] Optimization parameters applied for antra_document_chunks_new (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:10 - 
+Optimizing collection: project_6
+2025-10-07 23:11:16 - [INFO] Optimization parameters applied for project_6 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:16 - 
+Optimizing collection: antra_document_chunks_dense_005
+2025-10-07 23:11:22 - [INFO] Optimization parameters applied for antra_document_chunks_dense_005 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:22 - 
+Optimizing collection: antra_documents_001_project_25
+2025-10-07 23:11:29 - [INFO] Optimization parameters applied for antra_documents_001_project_25 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:29 - 
+Optimizing collection: antra_documents_001_project_32
+2025-10-07 23:11:35 - [INFO] Optimization parameters applied for antra_documents_001_project_32 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:35 - 
+Optimizing collection: antra_documents_001_project_37
+2025-10-07 23:11:41 - [INFO] Optimization parameters applied for antra_documents_001_project_37 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:41 - 
+Optimizing collection: antra_documents_1759562889_project_34
+2025-10-07 23:11:47 - [INFO] Optimization parameters applied for antra_documents_1759562889_project_34 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:47 - 
+Optimizing collection: antra_documents_001_project_63
+2025-10-07 23:11:53 - [INFO] Optimization parameters applied for antra_documents_001_project_63 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:53 - 
+Optimizing collection: project_8
+2025-10-07 23:11:59 - [INFO] Optimization parameters applied for project_8 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:11:59 - 
+Optimizing collection: antra_documents_001
+2025-10-07 23:12:05 - [INFO] Optimization parameters applied for antra_documents_001 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:05 - 
+Optimizing collection: proj_5__minilm384_hybrid
+2025-10-07 23:12:11 - [INFO] Optimization parameters applied for proj_5__minilm384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:11 - 
+Optimizing collection: proj_999__unknown384_hybrid
+2025-10-07 23:12:17 - [INFO] Optimization parameters applied for proj_999__unknown384_hybrid (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:17 - 
+Optimizing collection: antra_documents_001_project_55
+2025-10-07 23:12:23 - [INFO] Optimization parameters applied for antra_documents_001_project_55 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:23 - 
+Optimizing collection: hr_policy_semantic
+2025-10-07 23:12:29 - [INFO] Optimization parameters applied for hr_policy_semantic (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:29 - 
+Optimizing collection: antra_documents_001_project_29
+2025-10-07 23:12:35 - [INFO] Optimization parameters applied for antra_documents_001_project_29 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:35 - 
+Optimizing collection: antra_document_chunks_dense_002
+2025-10-07 23:12:41 - [INFO] Optimization parameters applied for antra_document_chunks_dense_002 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:41 - 
+Optimizing collection: antra_documents_001_project_64
+2025-10-07 23:12:47 - [INFO] Optimization parameters applied for antra_documents_001_project_64 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:47 - 
+Optimizing collection: antra_documents_001_project_49
+2025-10-07 23:12:54 - [INFO] Optimization parameters applied for antra_documents_001_project_49 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:12:54 - 
+Optimizing collection: antra_documents_001_project_38
+2025-10-07 23:13:00 - [INFO] Optimization parameters applied for antra_documents_001_project_38 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:00 - 
+Optimizing collection: antra_document_chunks
+2025-10-07 23:13:06 - [INFO] Optimization parameters applied for antra_document_chunks (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:06 - 
+Optimizing collection: antra_documents_001_project_48
+2025-10-07 23:13:12 - [INFO] Optimization parameters applied for antra_documents_001_project_48 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:12 - 
+Optimizing collection: antra_documents
+2025-10-07 23:13:18 - [INFO] Optimization parameters applied for antra_documents (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:18 - 
+Optimizing collection: quiz_chunks
+2025-10-07 23:13:24 - [INFO] Optimization parameters applied for quiz_chunks (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:24 - 
+Optimizing collection: antra_documents_001_project_30
+2025-10-07 23:13:30 - [INFO] Optimization parameters applied for antra_documents_001_project_30 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:30 - 
+Optimizing collection: antra_documents_001_project_3
+2025-10-07 23:13:36 - [INFO] Optimization parameters applied for antra_documents_001_project_3 (Segments: 2, Max Size: 5000000)
+2025-10-07 23:13:36 - 
+[INFO] All collections updated successfully! Qdrant will optimize in background.

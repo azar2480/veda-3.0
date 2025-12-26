@@ -1,0 +1,129 @@
+/* AskPage.mobile.css - Responsive styles for AskPage.jsx */
+
+.ask-page-mobile {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  min-height: 100vh;
+  background: var(--mobile-bg, #fff);
+}
+
+.ask-page-desktop {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  min-width: 220px;
+  background: var(--sidebar-bg, #f8f9fa);
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  min-width: 0;
+}
+
+.mobile-nav-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: var(--card-bg);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 100;
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -2px 8px var(--shadow);
+}
+
+.mobile-nav-bar button {
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  padding: 8px;
+  color: var(--color);
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-nav-bar button:hover {
+  background: var(--hover-bg);
+}
+
+.chat-area {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 64px;
+  background-color: var(--card-bg);
+}
+
+.chat-input-wrapper {
+  position: fixed;
+  bottom: 56px;
+  left: 0;
+  right: 0;
+  background: var(--card-bg);
+  padding: 8px 12px;
+  display: flex;
+  gap: 8px;
+  box-shadow: 0 -2px 8px var(--shadow);
+  border-top: 1px solid var(--border);
+  z-index: 100;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--color);
+}
+
+.send-btn {
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.dropdown-modal-mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--background);
+  color: var(--color);
+  z-index: 200;
+  overflow-y: auto;
+  padding: 24px 12px;
+}
+
+@media (max-width: 600px) {
+  .ask-page-desktop {
+    display: none;
+  }
+  .ask-page-mobile {
+    display: flex;
+  }
+  .sidebar {
+    display: none;
+  }
+  .main-content {
+    padding: 4px;
+  }
+}

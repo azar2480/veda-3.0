@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+myenv/
+
+# Node
+node_modules/
+
+# VSCode
+.vscode/
+
+# Visual Studio
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# Misc
+.env
+.env.*
+*.sqlite3
+*.db
+
+# Frontend
+frontend/dist/
+frontend/.env
+
+# Backend
+backend/.env
+backend/*.sqlite3
+backend/*.db
+backend/__pycache__/
+backend/myenv/
+
+# Ignore backups
+*.bak
+*.backup

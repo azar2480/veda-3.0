@@ -1,0 +1,214 @@
+2025-10-07 22:47:16 - Found collections: ['antra_documents_001_project_41', 'antra_documents_001_project_36', 'antra_documents_001_project_57', 'antra_documents_001_project_34', 'antra_document_chunks_dense_001', 'proj_1__oai1536_hybrid', 'antra_document_chunks_dense_003', 'antra_documents_001_project_42', 'antra_documents_001_project_28', 'proj_2__minilm384_hybrid', 'antra_documents_001_project_31', 'proj_7__minilm384_hybrid', 'antra_document_chunks_dense_004', 'test_proj_123__minilm384_hybrid', 'proj_1__unknown384_hybrid', 'antra_documents_001_project_54', 'antra_documents_001_project_62', 'antraweb_vectors', 'antra_documents_001_project_58', 'antra_documents_001_project_53', 'documents', 'antra_document_chunks_new', 'project_6', 'antra_document_chunks_dense_005', 'antra_documents_001_project_25', 'antra_documents_001_project_32', 'antra_documents_001_project_37', 'antra_documents_1759562889_project_34', 'antra_documents_001_project_63', 'project_8', 'antra_documents_001', 'proj_5__minilm384_hybrid', 'proj_999__unknown384_hybrid', 'antra_documents_001_project_55', 'hr_policy_semantic', 'antra_documents_001_project_29', 'antra_document_chunks_dense_002', 'antra_documents_001_project_64', 'antra_documents_001_project_49', 'antra_documents_001_project_38', 'antra_document_chunks', 'antra_documents_001_project_48', 'antra_documents', 'quiz_chunks', 'antra_documents_001_project_30', 'antra_documents_001_project_3']
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_41
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_41 at qdrant_backups\antra_documents_001_project_41_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_41: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_36
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_36 at qdrant_backups\antra_documents_001_project_36_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_36: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_57
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_57 at qdrant_backups\antra_documents_001_project_57_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_57: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_34
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_34 at qdrant_backups\antra_documents_001_project_34_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_34: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_dense_001
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_dense_001 at qdrant_backups\antra_document_chunks_dense_001_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_dense_001: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_1__oai1536_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_1__oai1536_hybrid at qdrant_backups\proj_1__oai1536_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_1__oai1536_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_dense_003
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_dense_003 at qdrant_backups\antra_document_chunks_dense_003_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_dense_003: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_42
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_42 at qdrant_backups\antra_documents_001_project_42_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_42: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_28
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_28 at qdrant_backups\antra_documents_001_project_28_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_28: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_2__minilm384_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_2__minilm384_hybrid at qdrant_backups\proj_2__minilm384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_2__minilm384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_31
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_31 at qdrant_backups\antra_documents_001_project_31_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_31: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_7__minilm384_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_7__minilm384_hybrid at qdrant_backups\proj_7__minilm384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_7__minilm384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_dense_004
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_dense_004 at qdrant_backups\antra_document_chunks_dense_004_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_dense_004: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: test_proj_123__minilm384_hybrid
+2025-10-07 22:47:16 - Creating backup for test_proj_123__minilm384_hybrid at qdrant_backups\test_proj_123__minilm384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for test_proj_123__minilm384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_1__unknown384_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_1__unknown384_hybrid at qdrant_backups\proj_1__unknown384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_1__unknown384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_54
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_54 at qdrant_backups\antra_documents_001_project_54_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_54: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_62
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_62 at qdrant_backups\antra_documents_001_project_62_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_62: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antraweb_vectors
+2025-10-07 22:47:16 - Creating backup for antraweb_vectors at qdrant_backups\antraweb_vectors_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antraweb_vectors: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_58
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_58 at qdrant_backups\antra_documents_001_project_58_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_58: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_53
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_53 at qdrant_backups\antra_documents_001_project_53_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_53: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: documents
+2025-10-07 22:47:16 - Creating backup for documents at qdrant_backups\documents_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for documents: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_new
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_new at qdrant_backups\antra_document_chunks_new_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_new: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: project_6
+2025-10-07 22:47:16 - Creating backup for project_6 at qdrant_backups\project_6_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for project_6: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_dense_005
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_dense_005 at qdrant_backups\antra_document_chunks_dense_005_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_dense_005: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_25
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_25 at qdrant_backups\antra_documents_001_project_25_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_25: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_32
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_32 at qdrant_backups\antra_documents_001_project_32_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_32: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_37
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_37 at qdrant_backups\antra_documents_001_project_37_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_37: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_1759562889_project_34
+2025-10-07 22:47:16 - Creating backup for antra_documents_1759562889_project_34 at qdrant_backups\antra_documents_1759562889_project_34_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_1759562889_project_34: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_63
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_63 at qdrant_backups\antra_documents_001_project_63_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_63: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: project_8
+2025-10-07 22:47:16 - Creating backup for project_8 at qdrant_backups\project_8_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for project_8: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001
+2025-10-07 22:47:16 - Creating backup for antra_documents_001 at qdrant_backups\antra_documents_001_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_5__minilm384_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_5__minilm384_hybrid at qdrant_backups\proj_5__minilm384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_5__minilm384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: proj_999__unknown384_hybrid
+2025-10-07 22:47:16 - Creating backup for proj_999__unknown384_hybrid at qdrant_backups\proj_999__unknown384_hybrid_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for proj_999__unknown384_hybrid: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_55
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_55 at qdrant_backups\antra_documents_001_project_55_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_55: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: hr_policy_semantic
+2025-10-07 22:47:16 - Creating backup for hr_policy_semantic at qdrant_backups\hr_policy_semantic_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for hr_policy_semantic: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_29
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_29 at qdrant_backups\antra_documents_001_project_29_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_29: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks_dense_002
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks_dense_002 at qdrant_backups\antra_document_chunks_dense_002_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks_dense_002: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_64
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_64 at qdrant_backups\antra_documents_001_project_64_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_64: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_49
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_49 at qdrant_backups\antra_documents_001_project_49_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_49: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_38
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_38 at qdrant_backups\antra_documents_001_project_38_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_38: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_document_chunks
+2025-10-07 22:47:16 - Creating backup for antra_document_chunks at qdrant_backups\antra_document_chunks_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_document_chunks: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_48
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_48 at qdrant_backups\antra_documents_001_project_48_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_48: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents
+2025-10-07 22:47:16 - Creating backup for antra_documents at qdrant_backups\antra_documents_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: quiz_chunks
+2025-10-07 22:47:16 - Creating backup for quiz_chunks at qdrant_backups\quiz_chunks_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for quiz_chunks: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_30
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_30 at qdrant_backups\antra_documents_001_project_30_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_30: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+Processing collection: antra_documents_001_project_3
+2025-10-07 22:47:16 - Creating backup for antra_documents_001_project_3 at qdrant_backups\antra_documents_001_project_3_20251007_224716...
+2025-10-07 22:47:16 - Backup failed for antra_documents_001_project_3: 'QdrantClient' object has no attribute 'backup_collection'
+2025-10-07 22:47:16 - 
+All collections processed safely!
+2025-10-07 22:49:35 - Found collections: ['antra_documents_001_project_41', 'antra_documents_001_project_36', 'antra_documents_001_project_57', 'antra_documents_001_project_34', 'antra_document_chunks_dense_001', 'proj_1__oai1536_hybrid', 'antra_document_chunks_dense_003', 'antra_documents_001_project_42', 'antra_documents_001_project_28', 'proj_2__minilm384_hybrid', 'antra_documents_001_project_31', 'proj_7__minilm384_hybrid', 'antra_document_chunks_dense_004', 'test_proj_123__minilm384_hybrid', 'proj_1__unknown384_hybrid', 'antra_documents_001_project_54', 'antra_documents_001_project_62', 'antraweb_vectors', 'antra_documents_001_project_58', 'antra_documents_001_project_53', 'documents', 'antra_document_chunks_new', 'project_6', 'antra_document_chunks_dense_005', 'antra_documents_001_project_25', 'antra_documents_001_project_32', 'antra_documents_001_project_37', 'antra_documents_1759562889_project_34', 'antra_documents_001_project_63', 'project_8', 'antra_documents_001', 'proj_5__minilm384_hybrid', 'proj_999__unknown384_hybrid', 'antra_documents_001_project_55', 'hr_policy_semantic', 'antra_documents_001_project_29', 'antra_document_chunks_dense_002', 'antra_documents_001_project_64', 'antra_documents_001_project_49', 'antra_documents_001_project_38', 'antra_document_chunks', 'antra_documents_001_project_48', 'antra_documents', 'quiz_chunks', 'antra_documents_001_project_30', 'antra_documents_001_project_3']
+2025-10-07 22:49:35 - 
+Processing collection: antra_documents_001_project_41
+2025-10-07 22:49:41 - Starting optimization for antra_documents_001_project_41 (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:49:41 - Optimization failed for antra_documents_001_project_41: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:49:41 - 
+Processing collection: antra_documents_001_project_36
+2025-10-07 22:49:47 - Starting optimization for antra_documents_001_project_36 (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:49:47 - Optimization failed for antra_documents_001_project_36: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:49:47 - 
+Processing collection: antra_documents_001_project_57
+2025-10-07 22:49:53 - Starting optimization for antra_documents_001_project_57 (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:49:53 - Optimization failed for antra_documents_001_project_57: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:49:53 - 
+Processing collection: antra_documents_001_project_34
+2025-10-07 22:49:59 - Starting optimization for antra_documents_001_project_34 (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:49:59 - Optimization failed for antra_documents_001_project_34: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:49:59 - 
+Processing collection: antra_document_chunks_dense_001
+2025-10-07 22:50:05 - Starting optimization for antra_document_chunks_dense_001 (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:50:05 - Optimization failed for antra_document_chunks_dense_001: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:50:05 - 
+Processing collection: proj_1__oai1536_hybrid
+2025-10-07 22:50:11 - Starting optimization for proj_1__oai1536_hybrid (Segments: 2, Max Size: 5000000)...
+2025-10-07 22:50:11 - Optimization failed for proj_1__oai1536_hybrid: 'QdrantClient' object has no attribute 'optimize_collection'
+2025-10-07 22:50:11 - 
+Processing collection: antra_document_chunks_dense_003

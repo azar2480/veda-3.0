@@ -1,0 +1,156 @@
+/* Mobile responsive design */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    z-index: 100;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+    z-index: 100;
+  }
+
+  .chat-area {
+    margin-left: 0 !important;
+    background-color: var(--card-bg);
+  }
+
+  .mobile-menu-button {
+    display: block;
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 100;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.5rem;
+  }
+
+  .top-bar {
+     padding: 1rem;
+     position: fixed;
+     top: 0;
+     left: 0;
+     right: 0;
+     z-index: 100;
+  }
+
+  .project-selector {
+     padding: 8px 12px;
+     max-width: 200px;
+     left: 2rem;
+  }
+
+  .project-name {
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .user-profile {
+    display: flex;
+  }
+
+  .project-selector {
+    display: flex;
+  }
+
+  .top-bar {
+    display: flex;
+  }
+
+  .messages-container {
+    padding: 16px;
+    margin-bottom: 140px;
+  }
+
+  .message-content {
+    max-width: 85%;
+    font-size: 0.9rem;
+  }
+
+  .chat-input-container {
+    padding: 0.5rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--card-bg);
+    border-top: 1px solid var(--border);
+    z-index: 50;
+  }
+
+
+}
+
+@media (max-width: 480px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .top-bar {
+     padding: 0.75rem;
+     position: fixed;
+     top: 0;
+     left: 0;
+     right: 0;
+     z-index: 100;
+  }
+
+  .project-selector {
+     padding: 6px 10px;
+     max-width: 150px;
+     left: 2rem;
+  }
+
+  .project-name {
+    font-size: 0.8rem;
+  }
+
+  .messages-container {
+    padding: 12px;
+  }
+  .message-content {
+    max-width: 90%;
+    font-size: 0.85rem;
+    padding: 12px 16px;
+  }
+
+  .message {
+    gap: 8px;
+  }
+
+  .message-avatar {
+    width: 28px;
+    height: 28px;
+  }
+
+  .chat-input-container {
+    padding: 0.25rem;
+  }
+}
+
+/* DatePicker popup z-index fix */
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
+
+/* Ensure DatePicker popup appears below the input */
+.react-datepicker-popper[data-placement^="bottom"] {
+  margin-top: 5px !important;
+}
+
+.react-datepicker-popper[data-placement^="top"] {
+  margin-bottom: 5px !important;
+}
+
+/* Set z-index for DataTable header */
+.sc-hvigdm.jlALNj.rdt_TableHead {
+  z-index: 1 !important;
+}

@@ -1,0 +1,92 @@
+.admin-dashboard {
+  background: var(--background);
+  color: var(--color);
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+}
+.admin-dashboard header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.admin-dashboard h1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+.logout-btn {
+  background: var(--error);
+  color: var(--button-text);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.4rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.tabs button {
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.4rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--color);
+  transition: all 0.2s ease;
+}
+.tabs button:hover {
+  background: var(--hover-bg);
+}
+.tabs .active {
+  background: var(--accent);
+  color: var(--button-text);
+}
+.users-table-container {
+  background: var(--card-bg);
+  border-radius: 1.5rem;
+  box-shadow: 0 2px 8px var(--shadow);
+  padding: 2rem;
+}
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  box-shadow: 0 2px 8px var(--shadow);
+}
+.users-table th, .users-table td {
+  padding: 1rem;
+  text-align: left;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  font-family: inherit;
+  color: var(--color);
+}
+.users-table th {
+  color: var(--color);
+  font-weight: 700;
+  background: var(--input-bg);
+}
+
+/* Sticky header styles for user table */
+.sticky-header-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f3f4f6;
+  z-index: 2;
+  box-shadow: 0 2px 2px -2px rgba(0,0,0,0.1);
+}
+.users-table select {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--color);
+}
